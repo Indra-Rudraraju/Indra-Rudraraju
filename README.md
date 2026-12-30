@@ -36,9 +36,9 @@ Fresher seeking entry-level opportunities as a **Python Developer, Generative AI
 ## 📌 Featured Projects
 
 <p align="center">
-  <a href="https://github.com/Indra-Rudraraju/agentic-rag"><img src="https://raw.githubusercontent.com/Indra-Rudraraju/agentic-rag/main/docs/screenshots/answer.png" height="185" alt="Agentic RAG answering a question with cited sources"></a>
-  <a href="https://github.com/Indra-Rudraraju/ai-resume-analyzer"><img src="https://raw.githubusercontent.com/Indra-Rudraraju/ai-resume-analyzer/main/screenshots/results.png" height="185" alt="AI Resume Analyzer showing a match score and skill gaps"></a>
-  <a href="https://github.com/Indra-Rudraraju/SAVEBITE-Smart-Food-Rescue-near-Expiray-Discount-Marketplace"><img src="https://raw.githubusercontent.com/Indra-Rudraraju/SAVEBITE-Smart-Food-Rescue-near-Expiray-Discount-Marketplace/main/docs/screenshots/home.png" height="185" alt="SaveBite marketplace home page"></a>
+  <a href="https://github.com/Indra-Rudraraju/agentic-rag"><img src="https://raw.githubusercontent.com/Indra-Rudraraju/agentic-rag/main/docs/screenshots/answer.png" height="165" alt="Agentic RAG answering a question with cited sources"></a>
+  <a href="https://github.com/Indra-Rudraraju/ai-resume-analyzer"><img src="https://raw.githubusercontent.com/Indra-Rudraraju/ai-resume-analyzer/main/screenshots/results.png" height="165" alt="AI Resume Analyzer showing a match score and skill gaps"></a>
+  <a href="https://github.com/Indra-Rudraraju/SAVEBITE-Smart-Food-Rescue-near-Expiray-Discount-Marketplace"><img src="https://raw.githubusercontent.com/Indra-Rudraraju/SAVEBITE-Smart-Food-Rescue-near-Expiray-Discount-Marketplace/main/docs/screenshots/home.png" height="165" alt="SaveBite marketplace home page"></a>
 </p>
 
 ### 🤖 [Agentic RAG: Company Document Assistant](https://github.com/Indra-Rudraraju/agentic-rag)
