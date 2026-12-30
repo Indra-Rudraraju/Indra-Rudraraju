@@ -1,7 +1,5 @@
 # Hi, I'm Indrasri Gopal Varma Rudraraju 👋
 
-<img src="https://github.com/Indra-Rudraraju.png?size=280" align="right" width="140" alt="Indrasri Gopal Varma Rudraraju">
-
 **Computer Science Graduate (2026) | Python | Generative AI**
 
 Fresher seeking entry-level opportunities as a **Python Developer, Generative AI Developer or Software Engineer**.
